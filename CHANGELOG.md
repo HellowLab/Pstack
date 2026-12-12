@@ -1,12 +1,14 @@
 # Changelog
 
-## [0.1.18] - 2026-11-21
+## [0.1.18] - 2026-12-12
 
-- Review all 14 changed sources through Pstack 0.15.46 without changing accepted model or effort settings.
+- Adapt upstream Pstack 0.15.51, preserving the reviewed 0.15.46 Windows-output change.
+- Make setup optional. Unconfigured workers select the newest verified compatible host model at run time, without pinning a release or replacing confirmed choices.
+- Add portable Reframe and No Prose workflows, better blinded eval controls, and Lean proof-evidence guidance. The upstream Lean runtime and fixtures remain source-only.
 - Preserve raw Statechart checker output when inspecting normalized Windows line endings. The upstream launcher, process cleanup and tests remain source-only and are not included in the portable package.
 - Preserve historical release artifacts and the existing private plugin identity.
 
-Native installation, model execution and rendering were not run for this version. The upstream Windows runtime changes are not part of this package.
+Live model selection and rendering were not qualified. Upstream executable helpers and their runtime dependencies are not part of this package.
 
 ## [0.1.17] - 2026-11-20
 

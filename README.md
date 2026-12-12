@@ -42,15 +42,19 @@ A reminder alone cannot update a plugin. An offline computer or unavailable acco
 
 As of November 18, 2026, a public OpenAI marketplace release is not being pursued. Use the qualified GitHub release for local or private-account installation through the routes above. These installations need update checks to stay current.
 
-This is not an official poteto, Cursor, or OpenAI release. Pstack uses only the tools and permissions available in the host. Version 0.1.18 is distributed through GitHub releases and is not fully host-qualified. GitHub releases are separate from plugin marketplace approval. The submitted 0.1.0-rc.5 package is preserved; its verified state on October 27, 2026 was In review / Not published.
+This is not an official poteto, Cursor, or OpenAI release. Pstack uses only the tools and permissions available in the host. Version 0.1.18 is a release candidate and is not fully host-qualified. GitHub releases are separate from plugin marketplace approval. The submitted 0.1.0-rc.5 package is preserved; its verified state on October 27, 2026 was In review / Not published.
 
-The source is pinned to Pstack **0.15.46**, commit [`aaeb0ea`](https://github.com/cursor/plugins/tree/aaeb0ea3a0584995aa8f55ce44c6c5259414b896/pstack). The [generated coverage map](resources/coverage.md) exposes the pinned version, last checked revision, adaptation status, and every source file's disposition. The [upstream workflow](.github/workflows/upstream.yml) is on `main` and checks subtree changes daily at 08:17 UTC. It detects changes without a version bump and requires adaptation review. It never merges or publishes.
+The source is pinned to Pstack **0.15.51**, commit [`c6a1d76`](https://github.com/cursor/plugins/tree/c6a1d764ee9eb0308ee099e17c04e566c76128b9/pstack). The [generated coverage map](resources/coverage.md) exposes the pinned version, last checked revision, adaptation status, and every source file's disposition. The [upstream workflow](.github/workflows/upstream.yml) is on `main` and checks subtree changes daily at 08:17 UTC. It detects changes without a version bump and requires adaptation review. It never merges or publishes.
 
 An isolated Linux test of Codex CLI `0.159.0-alpha.3` installed v0.1.13, matched all 183 cached files to the release ZIP, and discovered all 58 Pstack skills in a fresh process. Native removal left no test plugin or marketplace. Model smoke tests could not run without authentication in the isolated environment. This does not qualify v0.1.18 or every client or platform. See [the measured result and cleanup evidence](docs/validation.md#isolated-native-cli-check-for-0113).
 
+### Model defaults (setup is optional)
+
+Pstack works in projects without `/setup-pstack`. When the host can verify a newest compatible model for an unconfigured worker, Pstack selects it at the point of use without pinning a model release in the repo. If it cannot verify a choice, Pstack uses the host’s inherited defaults; an explicit latest-only requirement does not silently fall back to an older model. Use setup to choose your own models or reasoning budget. Saved choices still take precedence. Pstack cannot switch a running parent model or unlock models the host does not offer.
+
 ### Included workflows
 
-All 58 registered skill entry points and 22 playbook routes are represented. Use `poteto-help` for a guide, `how` for runtime behavior, `why` for rationale, `architect` for design, `interrogate` for critique, and `poteto-mode` for the workflow router. Slash spellings are aliases; the host's skill picker may expose them differently. Explicit-only invocation semantics are retained, including when the host must enforce them from instructions rather than metadata.
+All 60 registered skill entry points and 22 playbook routes are represented. Use `poteto-help` for a guide, `how` for runtime behavior, `why` for rationale, `architect` for design, `interrogate` for critique, and `poteto-mode` for the workflow router. Slash spellings are aliases; the host's skill picker may expose them differently. Explicit-only invocation semantics are retained, including when the host must enforce them from instructions rather than metadata.
 
 ### Limits and platform support
 

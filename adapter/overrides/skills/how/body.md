@@ -6,7 +6,7 @@ If the scope is ambiguous, state your interpretation and explore. The user can r
 
 ## 1. Explain
 
-Use one actual permitted subagent in a read-only role to explore and explain in one pass. Inherit the current model unless a supported override was requested. Give it the user's question and this brief:
+Use one actual permitted subagent in a read-only role to explore and explain in one pass. Resolve each worker’s model under the host contract. Give it the user's question and this brief:
 
 > You are writing an architectural explanation for a senior engineer. Explore the codebase and write an explanation that a senior engineer unfamiliar with this area could read and walk away with a solid mental model. They should understand the architecture well enough to start working in it confidently. You have read-only access to the codebase.
 

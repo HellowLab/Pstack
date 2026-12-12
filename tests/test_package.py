@@ -59,7 +59,7 @@ class PackageTests(unittest.TestCase):
 
     def test_all_registered_skills_and_invocation_semantics(self):
         upstream = sorted((ROOT / "upstream/pstack/skills").glob("*/SKILL.md"))
-        self.assertEqual(len(upstream), 58)
+        self.assertEqual(len(upstream), 60)
         self.assertEqual({p.parent.name for p in upstream}, set(self.rules["skills"]))
         for path in upstream:
             source = yaml.safe_load(path.read_text().split("---", 2)[1])
@@ -251,7 +251,10 @@ class PackageTests(unittest.TestCase):
             role, choices = line.split(": ", 1)
             if role in {"arena runners", "arena cross-judge pool", "architect runners",
                         "interrogate reviewers"}:
-                self.assertEqual(choices.split(", "), ["inherit-parent", "inherit-parent"])
+                model = "inherit-parent" if role == "arena cross-judge pool" else "latest-compatible"
+                self.assertEqual(choices.split(", "), [model, model])
+            else:
+                self.assertEqual(choices, "latest-compatible")
 
     def test_simplified_investigations_and_vendor_judging(self):
         for skill in ("how", "why"):
@@ -281,7 +284,7 @@ class PackageTests(unittest.TestCase):
         self.assertIn("bundled upstream generators are unsupported", metadata["description"])
         self.assertIn("../statechart/SKILL.md", self.files["skills/poteto-help/SKILL.md"].decode())
         support = [p for p in self.rules["files"] if p.startswith("skills/statechart/scripts/")]
-        self.assertEqual(len(support), 408)
+        self.assertEqual(len(support), 496)
         self.assertIn("skills/statechart/scripts/janitor.ts", support)
         self.assertIn("skills/statechart/scripts/kill.ts", support)
         for path in support:
@@ -319,8 +322,8 @@ class PackageTests(unittest.TestCase):
 
     def test_setup_host_contract_retains_role_settings(self):
         contract = self.files["resources/host-contract.md"].decode()
-        self.assertIn("revalidate them against actual host capabilities", contract)
-        self.assertIn("never pass those aliases as API identifiers", contract)
+        self.assertIn("Revalidate them against actual host capabilities", contract)
+        self.assertIn("Never pass those aliases as API identifiers", contract)
         for name in ("bug-fix", "feature", "refactoring", "hillclimb", "perf-issue"):
             playbook = self.files[f"skills/poteto-mode/playbooks/{name}.md"].decode()
             self.assertIn("role settings allowed by the host contract", playbook)

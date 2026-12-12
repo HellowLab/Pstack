@@ -8,7 +8,7 @@ Use the scope the user names. Otherwise include the branch diff from its merge b
 
 ## Fan out
 
-Use the framing, isolated output locations and fan-out practices in [arena](../arena/SKILL.md), with accepted `interrogate reviewers` preferences instead of arena runners. An unconfigured role has two inherited entries. Run only actual permitted reviewers. Inherit the current model unless a supported override was requested. Preserve confirmed panel lists and report unavailable seats; repeated inherited models do not establish model diversity. If explicitly requested independent or multi-model review cannot run, report that gate as blocked, not satisfied by a single-agent substitute.
+Use the framing, isolated output locations and fan-out practices in [arena](../arena/SKILL.md), with accepted `interrogate reviewers` preferences instead of arena runners. An unconfigured role has two latest-compatible entries. Run only actual permitted reviewers. Resolve each model under the host contract. Preserve confirmed panel lists and report unavailable seats; repeated models do not establish model diversity. If explicitly requested independent or multi-model review cannot run, report that gate as blocked, not satisfied by a single-agent substitute.
 
 Copy scoped uncommitted changes into each isolated reproduction workspace so reviewers test the actual candidate, not just HEAD. Give each reviewer the same scope and intent and this brief:
 
