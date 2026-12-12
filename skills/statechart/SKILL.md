@@ -1,6 +1,6 @@
 ---
 name: statechart
-description: "Review product, protocol, service or design behavior as Mermaid statecharts or TLA+ sketches using verified available tools. Disclose missing checks, replay and rendering; bundled upstream generators are unsupported. Use for /statechart."
+description: "Explain behavior as Mermaid or audit supplied Lean proof evidence with verified tools. Disclose missing checks, replay and rendering; bundled upstream generators are unsupported. Use for /statechart."
 disable-model-invocation: true
 ---
 
@@ -14,7 +14,7 @@ Show how a product, protocol, service or design moves between states as a Mermai
 
 ## Establish capability and scope
 
-This skills-only adaptation does not package or execute upstream's TypeScript statechart pipeline, executable view modules, TLC integration or Pele renderer. Do not run helpers from the vendored snapshot, infer a local skill path from a cloud resource, install dependencies automatically (including mise, Java/TLC or renderer npm packages), or claim a chart was generated or checked by those tools. Verify any existing project-local modeling, checking and rendering tools and the user's authorization before using them. Mapping modules are executable code, not inert labels; inspect and trust them before any authorized execution.
+This skills-only adaptation does not package or execute upstream's TypeScript statechart pipeline, executable view modules, TLC integration, Lean extractor or Pele renderer. Do not run helpers from the vendored snapshot, infer a local skill path from a cloud resource, install dependencies automatically (including mise, Java/TLC or renderer npm packages), or claim a chart was generated or checked by those tools. Verify any existing project-local modeling, checking and rendering tools and the user's authorization before using them. Mapping modules are executable code, not inert labels; inspect and trust them before any authorized execution.
 
 Use an authorized scratch directory or isolated copy; preserve the original model and application. Use a new empty output directory per run, and preserve prior outputs and files created concurrently; never overwrite them to force regeneration. Without a supported checker, provide a clearly labeled unverified Mermaid sketch or TLA+ skeleton and the missing checks. Manual translation does not guarantee that a chart and model stay synchronized. Missing tools do not turn a sketch into a checked result.
 
@@ -52,9 +52,17 @@ With `VIEW` or `SYMMETRY`, a drawn state may represent several concrete states, 
 
 Separate the chart budget from the checking budget. In the reviewed upstream pipeline, more than 500 model states can produce only bug paths or no chart when no rule breaks. Later rule-checking passes after the first failure can stop at 100,000 distinct states. These are upstream tool limits, not bundled capabilities or promises about another checker. Report the actual configured bounds and every rule not checked because of a cap or error. A rule not checked may hold or break. Preserve any already established violation when later evaluation fails, while marking remaining rules and drawing coverage incomplete. The initial check has no universal time/state bound; use the actual authorized resource budget and report a stop without claiming completion. A later bounded pass can change variable ordering and the selected temporal counterexample; do not promise identical witness paths across runs. Keep the original-config checker output distinct from later per-rule runs. Do not call a missing chart a failed check or treat a chart as exhaustive exploration.
 
+Preserve raw checker output. If you normalize Windows line endings for inspection or parsing, work on a copy and check the interpreted verdict against the original output. If diagnostics or the verdict cannot be reconciled, report the check as unverified.
+
 When a checker cannot read a model, report its actual syntax or name-resolution diagnostic with source line and column when available, rather than only a runtime stack trace. Keep excerpts bounded and disclose truncation. Do not invent diagnostics or rerun an unavailable tool.
 
 For parent-state diagrams, keep entry arrows out of title bars without changing transition meaning. A single outside source may enter the parent border and continue through its start marker, preserving each label. Keep separate direct arrows when different sources enter different children; merging them into one start marker would lose which source reached which child. Inspect the actual rendering when available.
+
+## Lean 4 proof evidence
+
+For an existing Lean proof, inspect the authorized source, exact theorem, toolchain and available build or axiom audit. Elaboration and executable view modules can run code; use only independently supported, trusted project-local tooling. Never install Lean or execute the vendored extractor. An input fact file or visual chart is not proof by itself.
+
+When verified proof evidence exists, put a plain-language lemma dependency chart first and a proof tree second if useful. Distinguish proved steps, open goals, failing tactics, `sorry`, custom axioms and unchecked native computation. Keep the shortest evidenced dependency path to each material gap visible. Labels and view filters must not hide trust failures or change their status. List omitted clean supporting lemmas and pin the theorem, revision, raw diagnostics and checked axiom list. A chart explains a proof; it does not replace a standalone build or axiom check. Without those checks, label it an unverified sketch.
 
 ## Inspect and hand off
 

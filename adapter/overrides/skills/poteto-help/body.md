@@ -26,19 +26,19 @@ When the question concerns races, invariants, or cases ordinary tests rarely rea
 When no role preferences are available and they affect the answer, offer setup at most once per chat. It matters when the user is new, asks about setup or cost, or needs to know which models run. Ask whether they want to choose role models and a reasoning budget now. Offer these choices:
 
 - Now. After acceptance, route to [`setup-pstack`](../setup-pstack/SKILL.md) and answer the original question too.
-- Later. Answer the original question and say that roles use the current inherited host settings until accepted preferences are available.
+- Later. Answer the original question and say that Pstack works without setup: unconfigured workers use the newest verifiably compatible model, with inherited host settings as the fallback.
 
 Continue answering the original question while the offer is pending. Reuse confirmed preferences without repeating setup. The offer does not authorize changing models, writing preferences, or changing host settings.
 
 ## Get set up
 
 1. Install Pstack only through a supported host plugin installation surface. This is an independent adaptation, not the official Cursor release. Native compatibility must be verified; no marketplace listing is published by these instructions.
-2. Run [`/setup-pstack`](../setup-pstack/SKILL.md) to choose a reasoning budget and model preferences for each role using the host's available controls. Review and accept the proposed settings before saving them. Defaults inherit the current model; saved preferences apply in future sessions only when the host's loading mechanism has been verified.
+2. Optionally run [`/setup-pstack`](../setup-pstack/SKILL.md) to choose a reasoning budget and model preferences for each role using the host's available controls. Review and accept the proposed settings before saving them. Without setup, use the host contract’s latest-compatible defaults; saved preferences apply in future sessions only when the host's loading mechanism has been verified.
 3. Start a real task with `/poteto-mode`, a goal, and a check that can pass or fail.
 
 Setup offers once each to generate an app verification skill and a formal verification skill when the project lacks a suitable workflow. Generation requires acceptance; a declined offer is not repeated.
 
-Installing does not authorize an external action. Explicit-only skills run on invocation or a route from an invoked workflow; setup retains upstream's automatic eligibility. Read [`references/prompting.md`](references/prompting.md) to word the first prompt. Extra candidates and independent reviewers consume time and tokens; use only actual available workers and inherit model settings unless a supported override was requested. Missing independent review remains a gap.
+Installing does not authorize an external action. Explicit-only skills run on invocation or a route from an invoked workflow; setup retains upstream's automatic eligibility. Read [`references/prompting.md`](references/prompting.md) to word the first prompt. Extra candidates and independent reviewers consume time and tokens; use only actual available workers and resolve model settings under the host contract. Missing independent review remains a gap.
 
 ## Start a task with `/poteto-mode`
 
@@ -56,6 +56,7 @@ The default answer is `/poteto-mode`, which runs most of the others when its ste
 | Check that the agent understood the goal before work begins | [`/in-your-own-words`](../in-your-own-words/SKILL.md) |
 | Rewrite a prompt with an expert approach, primary sources, specific methods, and an outside check; return the prompt without executing the task | [`/sharpen`](../sharpen/SKILL.md) |
 | Catch up on changes in this chat, with every pending decision explained | [`/ketchup`](../ketchup/SKILL.md) |
+| Find sourced expert vocabulary and rewrite a description | [`/reframe`](../reframe/SKILL.md) |
 | Know how code works now, or where new code should live | [`/how`](../how/SKILL.md) |
 | Know why code is shaped this way, or where a number came from | [`/why`](../why/SKILL.md) |
 | Understand a change or subsystem, explained plainly | [`/teach`](../teach/SKILL.md) |
@@ -84,6 +85,7 @@ The default answer is `/poteto-mode`, which runs most of the others when its ste
 | Turn their own working habits into a personal mode skill | [`/automate-me`](../automate-me/SKILL.md) |
 | Turn what a finished task taught into skill edits | [`/reflect`](../reflect/SKILL.md) |
 | Stop agents from repeating the same mistakes in this repo | [`/correct`](../correct/SKILL.md) |
+| Audit agent-facing prose and test what remains | [`/no-prose`](../no-prose/SKILL.md) |
 | Explain the unsupported bot/webhook runtime and required dependencies | [`/make-bot-ui`](../make-bot-ui/SKILL.md) |
 | Find their way around pstack | `/poteto-help` |
 

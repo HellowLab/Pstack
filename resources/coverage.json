@@ -1,10 +1,10 @@
 {
-  "package_version": "0.1.17",
-  "upstream_commit": "e58dd043600587dbaf58ba315e7f2b38373eeb43",
-  "upstream_tree": "1186430edb1d16e41d644aaf155a92a09efe06ff",
-  "upstream_version": "0.15.44",
-  "latest_checked_commit": "e58dd043600587dbaf58ba315e7f2b38373eeb43",
-  "checked_at": "2026-11-19",
+  "package_version": "0.1.18",
+  "upstream_commit": "c6a1d764ee9eb0308ee099e17c04e566c76128b9",
+  "upstream_tree": "defc4895e1ba72b7192d051a9560ee9d0c6ad363",
+  "upstream_version": "0.15.51",
+  "latest_checked_commit": "c6a1d764ee9eb0308ee099e17c04e566c76128b9",
+  "checked_at": "2026-12-12",
   "adaptation_status": "reviewed",
   "host_validation": "not-qualified",
   "pending_files": [],
@@ -390,6 +390,13 @@
       "status": "adapted",
       "destination": "skills/no-comments/SKILL.md",
       "reason": "Explicit host workflow adaptation; source identity and invocation intent retained.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/no-prose/SKILL.md",
+      "status": "adapted",
+      "destination": "skills/no-prose/SKILL.md",
+      "reason": "Portable explicit-only workflow with host scope and evidence boundaries.",
       "review": "reviewed"
     },
     {
@@ -867,6 +874,13 @@
       "review": "reviewed"
     },
     {
+      "source": "skills/reframe/SKILL.md",
+      "status": "adapted",
+      "destination": "skills/reframe/SKILL.md",
+      "reason": "Portable explicit-only workflow with host scope and evidence boundaries.",
+      "review": "reviewed"
+    },
+    {
       "source": "skills/setup-pstack/SKILL.md",
       "status": "adapted",
       "destination": "skills/setup-pstack/SKILL.md",
@@ -996,6 +1010,150 @@
       "source": "skills/statechart/scripts/ir.ts",
       "status": "unsupported",
       "reason": "Source-only TypeScript/TLC pipeline, launcher, test or fixture; not packaged or executed. No automatic runtime installation, checker or renderer capability imported.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/janitor.ts",
+      "status": "unsupported",
+      "reason": "Source-only TypeScript/TLC pipeline, launcher, test or fixture; not packaged or executed. No automatic runtime installation, checker or renderer capability imported.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/kill.ts",
+      "status": "unsupported",
+      "reason": "Source-only TypeScript/TLC pipeline, launcher, test or fixture; not packaged or executed. No automatic runtime installation, checker or renderer capability imported.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/Extract.lean",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/backends/lemma-chart.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/backends/mermaid.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/backends/proof-chart.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/backends/report.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/frontends/facts.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/frontends/view.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/ir.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/attribute.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/blocks.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/budget.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/check.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/contract.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/fold.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/inline.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/mark.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/reduce.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/trust.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/passes/view-lemmas.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/pipeline.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/run.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/lean/toolchain.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
       "review": "reviewed"
     },
     {
@@ -3300,6 +3458,402 @@
       "source": "skills/statechart/scripts/test/labels.ts",
       "status": "unsupported",
       "reason": "Source-only TypeScript/TLC pipeline, launcher, test or fixture; not packaged or executed. No automatic runtime installation, checker or renderer capability imported.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-attribute.test.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-cli.test.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/BranchFold.lean",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/expected.exit",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/facts.json",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/lemmas.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/proof.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/BranchFold/report.md",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/Clean.lean",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/expected.exit",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/facts.json",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/lemmas.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/proof.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Clean/report.md",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/CustomAxiom.lean",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/expected.exit",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/facts.json",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/lemmas.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/proof.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/EquationArms.lean",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/expected.exit",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/facts.json",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/lemmas.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/proof.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/EquationArms/report.md",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/ErrorTactic.lean",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/expected.exit",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/facts.json",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/lemmas.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/proof.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/InlineSubproof.lean",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/expected.exit",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/facts.json",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/lemmas.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/proof.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/Mutual.lean",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/expected.exit",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/facts.json",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/lemmas.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/proof.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/Mutual/report.md",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/NativeDecide.lean",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/expected.exit",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/facts.json",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/lemmas.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/proof.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/TermMode/TermMode.lean",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/TermMode/expected.exit",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/TermMode/facts.json",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/TermMode/lemmas.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/TermMode/report.md",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/WithSorry.lean",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/expected.exit",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/facts.json",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/lemmas.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/proof.mmd",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-corpus/WithSorry/report.md",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-deps.test.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-live.test.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-render.test.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-steps.test.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
+      "review": "reviewed"
+    },
+    {
+      "source": "skills/statechart/scripts/test/lean-view.test.ts",
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline.",
       "review": "reviewed"
     },
     {

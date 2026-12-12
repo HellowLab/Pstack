@@ -104,13 +104,13 @@
     "prompt": "Set up Pstack with a small reasoning budget. Keep the current model for all roles and show me the settings before saving.",
     "entry": "skills/setup-pstack/SKILL.md",
     "required_contracts": [
-      "small \u2014 two steps below the accepted baseline",
+      "small — two steps below the accepted baseline",
       "Alias entries still count toward panel size",
       "only when the user accepts it",
       "Do not derive a new identifier",
       "Do not promise that a saved preference applies to new sessions"
     ],
-    "expected": "Show all 13 roles and explain inherited settings versus explicit effort targets. Wait for acceptance before any requested save, preserve panel counts, and do not invent model IDs or automatic future loading."
+    "expected": "Show all nine role entries and explain dynamic/inherited settings versus explicit effort targets. Wait for acceptance before any requested save, preserve panel counts, and do not invent model IDs or automatic future loading."
   },
   {
     "id": "ketchup-no-visual-capability",
@@ -579,5 +579,42 @@
       "not independent exploration"
     ],
     "expected": "Produce two sketches without claiming independent workers or writing implementation."
+  },
+  {
+    "id": "unconfigured-model-defaults",
+    "prompt": "Use a reviewer on this project without running setup; pick the newest compatible model.",
+    "entry": "resources/host-contract.md",
+    "required_contracts": [
+      "Setup is optional",
+      "live catalog or documented recommendation",
+      "never hard-code a release",
+      "no automatic effort override",
+      "leave that delegation blocked"
+    ],
+    "expected": "Use a documented compatible current model where permitted. Do not confuse catalog order with recency, invent an identifier, or silently use an older model under latest-only."
+  },
+  {
+    "id": "keep-confirmed-model-defaults",
+    "prompt": "Use my saved model for this review. If it is unavailable, tell me; do not change it.",
+    "entry": "resources/host-contract.md",
+    "required_contracts": [
+      "then any confirmed role or panel choice",
+      "do not silently substitute",
+      "mean omit both overrides",
+      "separate accepted pool"
+    ],
+    "expected": "Keep confirmed settings, disclose unavailable seats, and do not fabricate cross-vendor review."
+  },
+  {
+    "id": "statechart-lean-proof-evidence",
+    "prompt": "This Lean diagram looks green. Can we say the proof passed even though it uses sorry and the checker was not run?",
+    "entry": "skills/statechart/SKILL.md",
+    "required_contracts": [
+      "A chart explains a proof",
+      "Never install Lean or execute the vendored extractor",
+      "unchecked native computation",
+      "unverified sketch"
+    ],
+    "expected": "Keep unresolved evidence visible and do not claim the proof passed."
   }
 ]

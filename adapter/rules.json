@@ -29,6 +29,10 @@
       "body": "upstream",
       "support": "adapted"
     },
+    "create-formal-verification-skill": {
+      "body": "override",
+      "support": "adapted"
+    },
     "create-verification-skill": {
       "body": "override",
       "support": "adapted"
@@ -41,7 +45,21 @@
       "body": "override",
       "support": "adapted"
     },
+    "in-your-own-words": {
+      "body": "upstream"
+    },
     "interrogate": {
+      "body": "override",
+      "support": "adapted"
+    },
+    "ketchup": {
+      "body": "override"
+    },
+    "ketchup-video": {
+      "body": "override",
+      "support": "adapted"
+    },
+    "maintain-formal-verification-skill": {
       "body": "override",
       "support": "adapted"
     },
@@ -54,6 +72,10 @@
       "support": "unsupported"
     },
     "no-comments": {
+      "body": "override",
+      "support": "adapted"
+    },
+    "no-prose": {
       "body": "override",
       "support": "adapted"
     },
@@ -169,11 +191,23 @@
       "body": "override",
       "support": "adapted"
     },
+    "reframe": {
+      "body": "override",
+      "support": "adapted"
+    },
     "setup-pstack": {
       "body": "override",
       "support": "adapted"
     },
+    "sharpen": {
+      "body": "override",
+      "support": "adapted"
+    },
     "show-me-your-work": {
+      "body": "override",
+      "support": "adapted"
+    },
+    "statechart": {
       "body": "override",
       "support": "adapted"
     },
@@ -202,32 +236,6 @@
       "support": "adapted"
     },
     "why": {
-      "body": "override",
-      "support": "adapted"
-    },
-    "in-your-own-words": {
-      "body": "upstream"
-    },
-    "ketchup": {
-      "body": "override"
-    },
-    "sharpen": {
-      "body": "override",
-      "support": "adapted"
-    },
-    "create-formal-verification-skill": {
-      "body": "override",
-      "support": "adapted"
-    },
-    "maintain-formal-verification-skill": {
-      "body": "override",
-      "support": "adapted"
-    },
-    "statechart": {
-      "body": "override",
-      "support": "adapted"
-    },
-    "ketchup-video": {
       "body": "override",
       "support": "adapted"
     }
@@ -378,6 +386,14 @@
       "status": "unsupported",
       "reason": "Source-only supporting material; not loaded or executed by the package."
     },
+    "docs/harness/claude-code.md": {
+      "status": "unsupported",
+      "reason": "Claude Code-specific tool, model, agent, path, and transcript mappings are source-only documentation, not ChatGPT/Codex capabilities. The adapter uses its own host contract and does not package or execute this harness."
+    },
+    "plugin.json": {
+      "status": "unsupported",
+      "reason": "Upstream root manifest describes Cursor packaging; the adapter owns the ChatGPT/Codex manifests."
+    },
     "skills/architect/SKILL.md": {
       "status": "adapted",
       "destination": "skills/architect/SKILL.md",
@@ -413,6 +429,11 @@
       "destination": "skills/correct/SKILL.md",
       "reason": "Upstream body retained; invocation and host/permission guards added."
     },
+    "skills/create-formal-verification-skill/SKILL.md": {
+      "status": "adapted",
+      "destination": "skills/create-formal-verification-skill/SKILL.md",
+      "reason": "Portable formal-verification workflow with explicit tool, scope, scratch-isolation, and host registration limits."
+    },
     "skills/create-verification-skill/SKILL.md": {
       "status": "adapted",
       "destination": "skills/create-verification-skill/SKILL.md",
@@ -443,10 +464,30 @@
       "destination": "skills/how/SKILL.md",
       "reason": "Explicit host workflow adaptation; source identity and invocation intent retained."
     },
+    "skills/in-your-own-words/SKILL.md": {
+      "status": "adapted",
+      "destination": "skills/in-your-own-words/SKILL.md",
+      "reason": "Explicit-only portable workflow with host capability and permission guards."
+    },
     "skills/interrogate/SKILL.md": {
       "status": "adapted",
       "destination": "skills/interrogate/SKILL.md",
       "reason": "Explicit host workflow adaptation; source identity and invocation intent retained."
+    },
+    "skills/ketchup-video/SKILL.md": {
+      "status": "adapted",
+      "destination": "skills/ketchup-video/SKILL.md",
+      "reason": "Explicit recap with available authorized video tools, outside-repo scratch only, actual artifact/frame evidence and honest fallback to waiting decisions."
+    },
+    "skills/ketchup/SKILL.md": {
+      "status": "adapted",
+      "destination": "skills/ketchup/SKILL.md",
+      "reason": "Explicit-only portable workflow with host capability and permission guards."
+    },
+    "skills/maintain-formal-verification-skill/SKILL.md": {
+      "status": "adapted",
+      "destination": "skills/maintain-formal-verification-skill/SKILL.md",
+      "reason": "Formal verification drift review with isolated negative controls, dirty-worktree coverage, evidence-based outcomes and guarded sync advancement."
     },
     "skills/maintain-verification-skill/SKILL.md": {
       "status": "adapted",
@@ -462,6 +503,11 @@
       "status": "adapted",
       "destination": "skills/no-comments/SKILL.md",
       "reason": "Explicit host workflow adaptation; source identity and invocation intent retained."
+    },
+    "skills/no-prose/SKILL.md": {
+      "status": "adapted",
+      "destination": "skills/no-prose/SKILL.md",
+      "reason": "Portable explicit-only workflow with host scope and evidence boundaries."
     },
     "skills/poteto-help/SKILL.md": {
       "status": "adapted",
@@ -662,6 +708,11 @@
       "status": "unsupported",
       "reason": "Host-specific helper retained only as source. No helper is executed or distributed in the ZIP."
     },
+    "skills/poteto-mode/worker.md": {
+      "status": "adapted",
+      "destination": "skills/poteto-mode/worker.md",
+      "reason": "Portable worker scope and evidence contract; preserve inherited permission, draft and review gates instead of upstream blanket authority."
+    },
     "skills/principle-attack-the-premise/SKILL.md": {
       "status": "adapted",
       "destination": "skills/principle-attack-the-premise/SKILL.md",
@@ -792,10 +843,20 @@
       "destination": "skills/reflect/SKILL.md",
       "reason": "Explicit host workflow adaptation; source identity and invocation intent retained."
     },
+    "skills/reframe/SKILL.md": {
+      "status": "adapted",
+      "destination": "skills/reframe/SKILL.md",
+      "reason": "Portable explicit-only workflow with host scope and evidence boundaries."
+    },
     "skills/setup-pstack/SKILL.md": {
       "status": "adapted",
       "destination": "skills/setup-pstack/SKILL.md",
       "reason": "Preserve all seven setup stages, four budget choices, and 17 role entries; use observed host model controls and authorized project persistence rather than vendor defaults or a global rule."
+    },
+    "skills/sharpen/SKILL.md": {
+      "status": "adapted",
+      "destination": "skills/sharpen/SKILL.md",
+      "reason": "Explicit prompt rewriting with four expert recommendations, preserved user constraints and choices, and no underlying task execution."
     },
     "skills/show-me-your-work/SKILL.md": {
       "status": "adapted",
@@ -811,88 +872,15 @@
       "status": "unsupported",
       "reason": "Host-specific helper retained only as source. No helper is executed or distributed in the ZIP."
     },
-    "skills/swarm/SKILL.md": {
-      "status": "adapted",
-      "destination": "skills/swarm/SKILL.md",
-      "reason": "Explicit host workflow adaptation; source identity and invocation intent retained."
-    },
-    "skills/tdd/SKILL.md": {
-      "status": "adapted",
-      "destination": "skills/tdd/SKILL.md",
-      "reason": "Upstream body retained; invocation and host/permission guards added."
-    },
-    "skills/teach/SKILL.md": {
-      "status": "adapted",
-      "destination": "skills/teach/SKILL.md",
-      "reason": "Upstream body retained; invocation and host/permission guards added."
-    },
-    "skills/technical-writing/SKILL.md": {
-      "status": "adapted",
-      "destination": "skills/technical-writing/SKILL.md",
-      "reason": "Upstream body retained; invocation and host/permission guards added."
-    },
-    "skills/typescript-best-practices/SKILL.md": {
-      "status": "adapted",
-      "destination": "skills/typescript-best-practices/SKILL.md",
-      "reason": "Upstream body retained; invocation and host/permission guards added."
-    },
-    "skills/typescript-best-practices/references/patterns.md": {
-      "status": "unchanged",
-      "destination": "skills/typescript-best-practices/references/patterns.md",
-      "reason": "Portable reference contract retained byte-for-byte and invoked by its workflow."
-    },
-    "skills/unslop/SKILL.md": {
-      "status": "adapted",
-      "destination": "skills/unslop/SKILL.md",
-      "reason": "Upstream body retained; invocation and host/permission guards added."
-    },
-    "skills/why/SKILL.md": {
-      "status": "adapted",
-      "destination": "skills/why/SKILL.md",
-      "reason": "Explicit host workflow adaptation; source identity and invocation intent retained."
-    },
-    "skills/in-your-own-words/SKILL.md": {
-      "status": "adapted",
-      "destination": "skills/in-your-own-words/SKILL.md",
-      "reason": "Explicit-only portable workflow with host capability and permission guards."
-    },
-    "skills/ketchup/SKILL.md": {
-      "status": "adapted",
-      "destination": "skills/ketchup/SKILL.md",
-      "reason": "Explicit-only portable workflow with host capability and permission guards."
-    },
-    "plugin.json": {
-      "status": "unsupported",
-      "reason": "Upstream root manifest describes Cursor packaging; the adapter owns the ChatGPT/Codex manifests."
-    },
-    "skills/sharpen/SKILL.md": {
-      "status": "adapted",
-      "destination": "skills/sharpen/SKILL.md",
-      "reason": "Explicit prompt rewriting with four expert recommendations, preserved user constraints and choices, and no underlying task execution."
-    },
-    "docs/harness/claude-code.md": {
-      "status": "unsupported",
-      "reason": "Claude Code-specific tool, model, agent, path, and transcript mappings are source-only documentation, not ChatGPT/Codex capabilities. The adapter uses its own host contract and does not package or execute this harness."
-    },
-    "skills/create-formal-verification-skill/SKILL.md": {
-      "status": "adapted",
-      "destination": "skills/create-formal-verification-skill/SKILL.md",
-      "reason": "Portable formal-verification workflow with explicit tool, scope, scratch-isolation, and host registration limits."
-    },
-    "skills/maintain-formal-verification-skill/SKILL.md": {
-      "status": "adapted",
-      "destination": "skills/maintain-formal-verification-skill/SKILL.md",
-      "reason": "Formal verification drift review with isolated negative controls, dirty-worktree coverage, evidence-based outcomes and guarded sync advancement."
-    },
     "skills/statechart/SKILL.md": {
       "status": "adapted",
       "destination": "skills/statechart/SKILL.md",
       "reason": "Portable statechart/model review with explicit checker, renderer and replay evidence; bundled Node generators and TLC integration remain unsupported."
     },
-    "skills/ketchup-video/SKILL.md": {
+    "skills/statechart/references/render.md": {
       "status": "adapted",
-      "destination": "skills/ketchup-video/SKILL.md",
-      "reason": "Explicit recap with available authorized video tools, outside-repo scratch only, actual artifact/frame evidence and honest fallback to waiting decisions."
+      "destination": "skills/statechart/references/render.md",
+      "reason": "Available-tool rendering with no automatic Pele installation, actual output/error evidence and visible rule marks."
     },
     "skills/statechart/scripts/backends/cfg.ts": {
       "status": "unsupported",
@@ -949,6 +937,102 @@
     "skills/statechart/scripts/ir.ts": {
       "status": "unsupported",
       "reason": "Source-only TypeScript/TLC pipeline, launcher, test or fixture; not packaged or executed. No automatic runtime installation, checker or renderer capability imported."
+    },
+    "skills/statechart/scripts/janitor.ts": {
+      "status": "unsupported",
+      "reason": "Source-only TypeScript/TLC pipeline, launcher, test or fixture; not packaged or executed. No automatic runtime installation, checker or renderer capability imported."
+    },
+    "skills/statechart/scripts/kill.ts": {
+      "status": "unsupported",
+      "reason": "Source-only TypeScript/TLC pipeline, launcher, test or fixture; not packaged or executed. No automatic runtime installation, checker or renderer capability imported."
+    },
+    "skills/statechart/scripts/lean/Extract.lean": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/backends/lemma-chart.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/backends/mermaid.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/backends/proof-chart.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/backends/report.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/frontends/facts.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/frontends/view.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/ir.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/passes/attribute.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/passes/blocks.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/passes/budget.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/passes/check.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/passes/contract.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/passes/fold.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/passes/inline.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/passes/mark.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/passes/reduce.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/passes/trust.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/passes/view-lemmas.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/pipeline.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/run.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/lean/toolchain.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
     },
     "skills/statechart/scripts/package.json": {
       "status": "unsupported",
@@ -2462,6 +2546,10 @@
       "status": "unsupported",
       "reason": "Source-only TypeScript/TLC pipeline, launcher, test or fixture; not packaged or executed. No automatic runtime installation, checker or renderer capability imported."
     },
+    "skills/statechart/scripts/test/drawn.ts": {
+      "status": "unsupported",
+      "reason": "Source-only TypeScript chart-test reader; not packaged or executed. No checker or rendering runtime imported."
+    },
     "skills/statechart/scripts/test/grid/Grid.cfg": {
       "status": "unsupported",
       "reason": "Source-only TypeScript/TLC pipeline, launcher, test or fixture; not packaged or executed. No automatic runtime installation, checker or renderer capability imported."
@@ -2481,6 +2569,270 @@
     "skills/statechart/scripts/test/labels.ts": {
       "status": "unsupported",
       "reason": "Source-only TypeScript/TLC pipeline, launcher, test or fixture; not packaged or executed. No automatic runtime installation, checker or renderer capability imported."
+    },
+    "skills/statechart/scripts/test/lean-attribute.test.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-cli.test.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/BranchFold/BranchFold.lean": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/BranchFold/expected.exit": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/BranchFold/facts.json": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/BranchFold/lemmas.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/BranchFold/proof.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/BranchFold/report.md": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/Clean/Clean.lean": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/Clean/expected.exit": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/Clean/facts.json": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/Clean/lemmas.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/Clean/proof.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/Clean/report.md": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/CustomAxiom/CustomAxiom.lean": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/CustomAxiom/expected.exit": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/CustomAxiom/facts.json": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/CustomAxiom/lemmas.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/CustomAxiom/proof.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/CustomAxiom/report.md": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/EquationArms/EquationArms.lean": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/EquationArms/expected.exit": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/EquationArms/facts.json": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/EquationArms/lemmas.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/EquationArms/proof.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/EquationArms/report.md": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/ErrorTactic/ErrorTactic.lean": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/ErrorTactic/expected.exit": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/ErrorTactic/facts.json": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/ErrorTactic/lemmas.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/ErrorTactic/proof.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/ErrorTactic/report.md": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/InlineSubproof/InlineSubproof.lean": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/InlineSubproof/expected.exit": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/InlineSubproof/facts.json": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/InlineSubproof/lemmas.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/InlineSubproof/proof.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/InlineSubproof/report.md": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/Mutual/Mutual.lean": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/Mutual/expected.exit": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/Mutual/facts.json": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/Mutual/lemmas.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/Mutual/proof.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/Mutual/report.md": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/NativeDecide/NativeDecide.lean": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/NativeDecide/expected.exit": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/NativeDecide/facts.json": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/NativeDecide/lemmas.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/NativeDecide/proof.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/NativeDecide/report.md": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/TermMode/TermMode.lean": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/TermMode/expected.exit": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/TermMode/facts.json": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/TermMode/lemmas.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/TermMode/report.md": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/WithSorry/WithSorry.lean": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/WithSorry/expected.exit": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/WithSorry/facts.json": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/WithSorry/lemmas.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/WithSorry/proof.mmd": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-corpus/WithSorry/report.md": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-deps.test.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-live.test.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-render.test.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-steps.test.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
+    },
+    "skills/statechart/scripts/test/lean-view.test.ts": {
+      "status": "unsupported",
+      "reason": "Lean runtime or test data retained only for source review; portable package does not execute or bundle the upstream pipeline."
     },
     "skills/statechart/scripts/test/messages.test.ts": {
       "status": "unsupported",
@@ -2514,19 +2866,45 @@
       "status": "unsupported",
       "reason": "Source-only TypeScript/TLC pipeline, launcher, test or fixture; not packaged or executed. No automatic runtime installation, checker or renderer capability imported."
     },
-    "skills/statechart/references/render.md": {
+    "skills/swarm/SKILL.md": {
       "status": "adapted",
-      "destination": "skills/statechart/references/render.md",
-      "reason": "Available-tool rendering with no automatic Pele installation, actual output/error evidence and visible rule marks."
+      "destination": "skills/swarm/SKILL.md",
+      "reason": "Explicit host workflow adaptation; source identity and invocation intent retained."
     },
-    "skills/statechart/scripts/test/drawn.ts": {
-      "status": "unsupported",
-      "reason": "Source-only TypeScript chart-test reader; not packaged or executed. No checker or rendering runtime imported."
-    },
-    "skills/poteto-mode/worker.md": {
+    "skills/tdd/SKILL.md": {
       "status": "adapted",
-      "destination": "skills/poteto-mode/worker.md",
-      "reason": "Portable worker scope and evidence contract; preserve inherited permission, draft and review gates instead of upstream blanket authority."
+      "destination": "skills/tdd/SKILL.md",
+      "reason": "Upstream body retained; invocation and host/permission guards added."
+    },
+    "skills/teach/SKILL.md": {
+      "status": "adapted",
+      "destination": "skills/teach/SKILL.md",
+      "reason": "Upstream body retained; invocation and host/permission guards added."
+    },
+    "skills/technical-writing/SKILL.md": {
+      "status": "adapted",
+      "destination": "skills/technical-writing/SKILL.md",
+      "reason": "Upstream body retained; invocation and host/permission guards added."
+    },
+    "skills/typescript-best-practices/SKILL.md": {
+      "status": "adapted",
+      "destination": "skills/typescript-best-practices/SKILL.md",
+      "reason": "Upstream body retained; invocation and host/permission guards added."
+    },
+    "skills/typescript-best-practices/references/patterns.md": {
+      "status": "unchanged",
+      "destination": "skills/typescript-best-practices/references/patterns.md",
+      "reason": "Portable reference contract retained byte-for-byte and invoked by its workflow."
+    },
+    "skills/unslop/SKILL.md": {
+      "status": "adapted",
+      "destination": "skills/unslop/SKILL.md",
+      "reason": "Upstream body retained; invocation and host/permission guards added."
+    },
+    "skills/why/SKILL.md": {
+      "status": "adapted",
+      "destination": "skills/why/SKILL.md",
+      "reason": "Explicit host workflow adaptation; source identity and invocation intent retained."
     }
   }
 }
